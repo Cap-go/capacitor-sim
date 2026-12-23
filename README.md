@@ -1,6 +1,6 @@
-# @capgo/capacitor-sim
+# Capacitor SIM Plugin
 
-Read SIM card details in your Capacitor app, including carrier, country and network codes, with multiple active subscriptions on Android.
+Read SIM card details in your Capacitor app, including carrier, country and network codes, with multiple active subscriptions on Android. `@capgo/capacitor-sim` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_sim"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-sim" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -13,7 +13,7 @@ Read SIM card details in your Capacitor app, including carrier, country and netw
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_sim) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-sim` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-sim to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_sim) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_sim)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-sim/main/assets/github-social-preview.png" alt="@capgo/capacitor-sim for Capacitor apps" width="300" />
+  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-sim/main/assets/github-social-preview.png" alt="Capacitor SIM plugin for Ionic and Capacitor apps: carrier info and SIM card details on iOS and Android" width="300" />
 </p>
 
 ## Built and maintained with AI
@@ -30,7 +30,7 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Key features
 
-- **SIM info**: `getSimCards()` returns the available SIM records with carrier name, ISO country code, MCC and MNC.
+- **Carrier and SIM card info**: `getSimCards()` returns SIM records with carrier name, ISO country code, MCC and MNC for each detected card.
 - **Android subscriptions**: one entry per active subscription with its slot index and, when available, the phone number.
 - **Permissions**: `checkPermissions()` and `requestPermissions()` for phone state access on Android.
 - **iOS**: carrier data from Core Telephony. On iOS 16.4 and later the system may return `65535`, `--` or empty strings instead of real values.
@@ -38,9 +38,9 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/sim/
+Read the full [Capacitor SIM plugin documentation](https://capgo.app/docs/plugins/sim/) on the Capgo docs.
 
-## Compatibility
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -65,7 +65,7 @@ Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compil
 
 No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
-## Install
+## Install the Capacitor SIM plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -104,7 +104,7 @@ The returned `simCards` array contains carrier information for each detected SIM
 
 Starting with iOS 16.4 Apple restricts access to several carrier fields returned by CoreTelephony. On devices running iOS 16.4 or newer the plugin may return placeholder values such as `65535`, `--`, or empty strings for `carrierName`, `isoCountryCode`, `mobileCountryCode`, and `mobileNetworkCode`. This behaviour is handled at the OS level and is tracked upstream in [jonz94/capacitor-sim#8](https://github.com/jonz94/capacitor-sim/issues/8); there is currently no known workaround besides relying on Android data or older iOS versions.
 
-## API
+## Capacitor SIM plugin API
 
 <docgen-index>
 
